@@ -115,4 +115,5 @@ It prioritizes **real-world reasoning over blind data usage**.
 ## 👤 Author
 
 **Chhavi Luthra**
-Built as a focused React project to explore live data integration and real-world pricing logic.
+
+(Built as a focused React project to explore live data integration and real-world pricing logic.)
