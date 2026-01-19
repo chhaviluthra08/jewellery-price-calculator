@@ -111,7 +111,6 @@ It prioritizes **real-world reasoning over blind data usage**.
 * Deployment with live demo link
 
 ---
-
 ## 👤 Author
 
 **Chhavi Luthra**
